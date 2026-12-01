@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gonzalo Correa Jiménez — IT Security Engineer | SIEM/SOC · Cloud · IAM</title>
+<meta name="description" content="IT Security Engineer focused on SIEM/SOC, cloud security and IAM. Splunk, Wazuh, AWS, Azure, GCP, Terraform. Based in Argentina, open to remote roles.">
+<meta name="author" content="Gonzalo Correa Jiménez">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gonzalo Correa Jiménez — IT Security Engineer">
+<meta property="og:description" content="SIEM/SOC, cloud security and IAM. Detection engineering with Splunk and Wazuh.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Gonzalo Correa Jiménez","jobTitle":"IT Security Engineer","email":"mailto:gonzalocedoce@gmail.com","url":"https://goniscriptpublico.s3.us-east-2.amazonaws.com/index.html","sameAs":["https://www.linkedin.com/in/hgonzalo-correa/","https://github.com/gonzalocedoce"],"address":{"@type":"PostalAddress","addressCountry":"AR"}}
+</script>
+<style>
+:root{
+  --bg:#0b1220; --surface:#121a2b; --surface-2:#18233a; --border:#243049;
+  --text:#e6ebf5; --muted:#9aa7bf; --accent:#4ade80; --accent-ink:#06210f; --link:#7cc4ff;
+  --danger:#f87171;
+}
+@media (prefers-color-scheme: light){
+  :root{ --bg:#f6f8fc; --surface:#ffffff; --surface-2:#eef2f9; --border:#d8e0ee;
+    --text:#111a2e; --muted:#4a5870; --accent:#15803d; --accent-ink:#ffffff; --link:#0b5cad; --danger:#b91c1c; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--link)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--border);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-weight:700;letter-spacing:.2px;color:var(--text);text-decoration:none}
+.brand span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}
+nav a:hover{color:var(--text)}
+.hero{padding:72px 0 48px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center}
+.avatar{width:132px;height:132px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);background:var(--surface-2)}
+.avatar-fallback{width:132px;height:132px;border-radius:50%;border:3px solid var(--accent);background:var(--surface-2);display:none;align-items:center;justify-content:center;font-size:2.4rem;font-weight:700;color:var(--accent)}
+.eyebrow{color:var(--accent);font-weight:600;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 10px}
+.role{font-size:1.15rem;color:var(--muted);margin:0 0 22px}
+.role b{color:var(--text);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--border);color:var(--text);text-decoration:none;font-weight:600;background:var(--surface)}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+section{padding:44px 0;border-top:1px solid var(--border)}
+h2{font-size:1.5rem;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:70ch}
+.about p{max-width:75ch;margin:0 0 14px}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.featured{grid-column:1/-1}
+.featured .kpis{margin-bottom:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h3{margin:0 0 8px;font-size:1.05rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:.85rem;padding:3px 10px;border-radius:999px;background:var(--surface-2);border:1px solid var(--border);color:var(--text)}
+.project h3{font-size:1.15rem}
+.project p{margin:0 0 12px;color:var(--muted)}
+.kpis{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px;padding:0;list-style:none}
+.kpis li{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:6px 12px;font-size:.9rem}
+.kpis b{color:var(--danger)}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.certs li{margin-bottom:6px}
+.contact a.mail{font-size:1.15rem;font-weight:600}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:.9rem}
+@media (max-width:640px){
+  .hero{grid-template-columns:1fr;padding-top:44px;text-align:left}
+  nav a{margin-left:12px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a href="#main" style="position:absolute;left:-999px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">goni<span>script</span></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap" id="top">
+  <div class="hero">
+    <div>
+      <img class="avatar" src="images/avatar.jpg" width="132" height="132" alt="Portrait of Gonzalo Correa Jiménez"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="avatar-fallback" aria-hidden="true">GC</div>
+    </div>
+    <div>
+      <p class="eyebrow">Security · Detection · Cloud</p>
+      <h1>Gonzalo Correa Jiménez</h1>
+      <p class="role"><b>IT Security Engineer</b> · SIEM/SOC · Cloud + Security · IAM</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:gonzalocedoce@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/hgonzalo-correa/" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/gonzalocedoce" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="lead">Security engineer with 10+ years in IT, now focused on detection, SIEM/SOAR and identity.</p>
+    <p>I started in help desk and infrastructure support, moved into cloud and identity engineering, and now work on the security side: deploying and integrating SIEM and SOAR platforms, writing detection rules, and reducing alert noise so analysts can focus on what matters.</p>
+    <p>I build hands-on labs and publish them with their queries, detections and findings, so the work can be reviewed and reproduced. I’m based in Argentina and open to remote roles in security engineering, SOC and cloud security.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lead">What I use day to day.</p>
+    <div class="grid g4">
+      <div class="card"><h3>SIEM / SOC</h3>
+        <ul class="tags"><li>Splunk</li><li>SPL</li><li>Wazuh</li><li>Detection engineering</li><li>MITRE ATT&amp;CK</li><li>Alerting</li><li>Threat hunting</li></ul></div>
+      <div class="card"><h3>Cloud</h3>
+        <ul class="tags"><li>AWS</li><li>Azure</li><li>GCP</li><li>Terraform</li><li>Kubernetes</li><li>Docker</li></ul></div>
+      <div class="card"><h3>Identity (IAM)</h3>
+        <ul class="tags"><li>Microsoft Entra ID</li><li>Active Directory</li><li>Intune</li><li>Access policies</li></ul></div>
+      <div class="card"><h3>Automation &amp; tooling</h3>
+        <ul class="tags"><li>PowerShell</li><li>Bash</li><li>Python</li><li>Git / GitHub</li><li>Linux</li><li>Prometheus</li><li>Grafana</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Hands-on labs with code, queries and findings you can check.</p>
+    <div class="grid g3">
+
+      <article class="card project featured">
+        <span class="badge">Featured</span>
+        <h3>Splunk SOC Lab: brute force detection in VPN logs</h3>
+        <p>Splunk Enterprise in Docker, a 2,862-event VPN dataset and six detections mapped to MITRE ATT&amp;CK. The lab finds a brute-force attack, the successful login that followed it, and sessions that never closed.</p>
+        <ul class="kpis">
+          <li><b>274</b> failed logins from one IP</li>
+          <li><b>92</b> failures in a single minute</li>
+          <li><b>6</b> detections · T1110, T1078, T1133</li>
+        </ul>
+        <ul class="tags" style="margin-bottom:14px"><li>Splunk</li><li>SPL</li><li>Docker</li><li>MITRE ATT&amp;CK</li></ul>
+        <a class="btn" href="https://github.com/gonzalocedoce/splunk-vpn-brute-force-lab" rel="noopener">View on GitHub</a>
+      </article>
+
+      <article class="card project">
+        <h3>Wazuh SIEM/XDR deployment</h3>
+        <p>Agent deployment, custom detection rules and integrations, with a focus on cutting alert volume and improving signal quality.</p>
+        <ul class="tags" style="margin-bottom:14px"><li>Wazuh</li><li>SIEM</li><li>XDR</li><li>Detection rules</li></ul>
+        <a class="btn" href="https://github.com/gonzalocedoce" rel="noopener">More on GitHub</a>
+      </article>
+
+      <article class="card project">
+        <h3>Monitoring stack: Prometheus + Grafana</h3>
+        <p>Containerized metrics and dashboards with Docker, built as a portfolio project for infrastructure observability.</p>
+        <ul class="tags" style="margin-bottom:14px"><li>Prometheus</li><li>Grafana</li><li>Docker</li></ul>
+        <a class="btn" href="https://github.com/gonzalocedoce" rel="noopener">More on GitHub</a>
+      </article>
+
+      <article class="card project">
+        <h3>Certifications</h3>
+        <ul class="certs" style="padding-left:18px;margin:0 0 6px">
+          <li><b>AWS Certified Solutions Architect – Associate</b> (SAA-C03)</li>
+          <li><b>Google Cloud</b> skill badge, Compute</li>
+          <li>Preparing: <b>AWS Certified Security – Specialty</b> (SCS-C02)</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lead">Open to remote roles in security engineering, SOC and cloud security.</p>
+    <p><a class="mail" href="mailto:gonzalocedoce@gmail.com">gonzalocedoce@gmail.com</a></p>
+    <div class="cta">
+      <a class="btn" href="https://www.linkedin.com/in/hgonzalo-correa/" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/gonzalocedoce" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y">2026</span> Gonzalo Correa Jiménez · Argentina</div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
